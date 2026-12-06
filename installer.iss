@@ -47,4 +47,4 @@ Name: "{autodesktop}\CastForge Studio"; Filename: "{app}\CastForge.exe"; Tasks: 
 [Run]
 ; normal install: optional "Launch" checkbox. Silent update: restart the app automatically.
 Filename: "{app}\CastForge.exe"; Description: "Launch CastForge Studio"; Flags: nowait postinstall skipifsilent
-Filename: "{app}\CastForge.exe"; Flags: nowait skipifnotsilent
+Filename: "{app}\CastForge.exe"; Flags: nowait skipifnotsilent runasoriginaluser
